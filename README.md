@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/mission-control.svg" width="100%" alt="NUOAN Mission Control：深色遥测网格上的青色线框机器人">
+  <img src="./assets/mission-control-live.svg" width="100%" alt="NUOAN Mission Control：深色遥测网格上的青色线框机器人">
 </p>
 
 # 张诺安 · Nuoan
